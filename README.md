@@ -10,11 +10,6 @@ Este repositório público atua como a central oficial de transparência exigida
 
 Para garantir o cumprimento estrito das políticas de **Uso Mínimo de Dados e Processamento Local**, cada extensão desenvolvida possui um documento de governança e privacidade dedicado, detalhando suas respectivas finalidades, permissões declaradas no Manifesto (V3) e escopo de atuação dentro dos navegadores baseados em Chromium.
 
-Selecione a extensão abaixo para acessar sua respectiva Política de Privacidade:
-
-*   [**Code Syntax Hub** - Política de Privacidade](./PRIVACY_CODE_SYNTAX_HUB.md) — *Formatador e visualizador inteligente de código (JSON, JS e CSS).*
-*   [**Omni Canvas Privacy** - Política de Privacidade](./PRIVACY_OMNICANVAS_PRIVACY.md) — *Ferramenta avançada de privacidade corporativa e conformidade de telas.*
-
 > 💡 **Nota para Revisores e Analistas de Lojas (Chromium Ecosystem):** Este repositório é atualizado dinamicamente à medida que novas ferramentas utilitárias são integradas à nossa suíte de extensões. Todos os nossos produtos seguem a premissa de processamento 100% em nível de cliente (*client-side*), com zero coleta ou transmissão de dados para servidores externos.
 
 ---
